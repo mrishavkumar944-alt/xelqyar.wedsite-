@@ -1,94 +1,34 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#071326">
-  <meta name="description" content="XELQYRA — Learn. Explore. Elevate. Discover thoughtful products for education, technology and lifestyle.">
-  <title>XELQYRA — Learn. Explore. Elevate.</title>
-  <link rel="icon" type="image/png" href="assets/xelqyra-logo.png">
-  <link rel="stylesheet" href="styles.css">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080f20"><title>XELQYRA — Learn. Explore. Elevate.</title>
+<style>
+:root{--bg:#080f20;--panel:#101b31;--gold:#d6b66a;--muted:#aab4c7;--line:#26344c;--white:#f7f5ef}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--white);font-family:Arial,sans-serif;line-height:1.55}a{color:inherit}.wrap{max-width:1100px;margin:auto;padding:0 20px}
+header{border-bottom:1px solid var(--line);position:sticky;top:0;background:#080f20ed;backdrop-filter:blur(12px);z-index:5}.nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{display:flex;align-items:center;gap:12px;text-decoration:none}.brand img{width:48px;height:48px;object-fit:contain;border-radius:50%}.brand b{letter-spacing:2px}.brand small{display:block;color:var(--gold);font-size:10px;letter-spacing:1px}.navlinks{display:flex;gap:20px;font-size:13px;color:var(--muted)}.navlinks a{text-decoration:none}.hero{padding:76px 0 58px;text-align:center;background:radial-gradient(ellipse at 50% 0%,#243655 0%,transparent 58%)}.eyebrow{color:var(--gold);letter-spacing:3px;font-size:11px}.hero h1{font-size:clamp(38px,8vw,68px);line-height:1.05;margin:18px 0}.hero h1 span{color:var(--gold)}.hero p{max-width:610px;margin:0 auto 26px;color:var(--muted)}.btn{display:inline-block;background:var(--gold);color:#101727;text-decoration:none;font-weight:bold;padding:12px 20px;border-radius:4px;border:0;cursor:pointer}.section{padding:42px 0}.section h2{font-size:27px;margin:0 0 8px}.sub{color:var(--muted);margin:0 0 22px}.filters{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 24px}.filter{background:transparent;border:1px solid var(--line);color:var(--muted);padding:8px 14px;border-radius:30px;cursor:pointer}.filter.active{border-color:var(--gold);color:var(--gold)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}.card{background:var(--panel);border:1px solid var(--line);border-radius:9px;overflow:hidden}.card img{width:100%;height:190px;object-fit:cover;background:#17243a}.cardbody{padding:16px}.card h3{margin:0 0 7px;font-size:17px}.card p{margin:0 0 12px;color:var(--muted);font-size:13px}.price{color:var(--gold);font-weight:bold;font-size:19px;margin-bottom:13px}.empty{padding:35px 18px;border:1px dashed var(--line);border-radius:8px;color:var(--muted);text-align:center}.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}.step{padding:20px;background:var(--panel);border:1px solid var(--line);border-radius:8px}.step strong{color:var(--gold);display:block;margin-bottom:6px}footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:13px}#status{color:var(--muted);font-size:13px;margin:12px 0}
+@media(max-width:620px){.navlinks{gap:10px;font-size:11px}.brand img{width:40px;height:40px}.hero{padding:55px 0 42px}}
+</style>
 </head>
 <body>
-  <div class="announcement">A new way to discover everyday essentials <span>— coming soon</span></div>
-  <header class="site-header">
-    <a class="brand" href="#" aria-label="XELQYRA home">
-      <img src="assets/xelqyra-logo.png" alt="XELQYRA — Learn. Explore. Elevate.">
-      <span class="brand-copy"><strong>XELQYRA</strong><small>LEARN. EXPLORE. ELEVATE.</small></span>
-    </a>
-    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
-    <nav class="nav">
-      <a href="#home">Home</a><a href="#shop">Discover</a><a href="#categories">Categories</a><a href="#about">Our story</a>
-      <a class="nav-cta" href="#contact">Get in touch <span>↗</span></a>
-    </nav>
-  </header>
-
-  <main>
-    <section class="hero" id="home">
-      <div class="hero-glow"></div>
-      <div class="hero-content">
-        <p class="eyebrow"><i></i> THE XELQYRA EXPERIENCE</p>
-        <h1>Thoughtful finds.<br><em>Elevated</em> everyday.</h1>
-        <p class="hero-lead">A considered collection for the way you learn, work and live. Discover useful essentials, chosen with purpose.</p>
-        <div class="hero-actions">
-          <a class="button button-gold" href="#shop">Explore the collection <span>→</span></a>
-          <a class="text-link" href="#categories">Discover our categories</a>
-        </div>
-        <div class="hero-note"><span class="note-line"></span><span>EDUCATION&nbsp;&nbsp; · &nbsp;&nbsp;TECHNOLOGY&nbsp;&nbsp; · &nbsp;&nbsp;LIFESTYLE</span></div>
-      </div>
-      <div class="hero-art" aria-label="XELQYRA brand emblem">
-        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
-        <div class="hero-logo-wrap"><img src="assets/xelqyra-logo.png" alt="XELQYRA logo"></div>
-        <div class="art-caption"><span>01 / 03</span><span>LEARN. EXPLORE. ELEVATE.</span></div>
-      </div>
-      <div class="hero-bottom"><span>CURATED FOR EVERYDAY PROGRESS</span><span>SCROLL TO EXPLORE ↓</span></div>
-    </section>
-
-    <section class="intro section" id="about">
-      <div class="section-kicker">01 — THE IDEA</div>
-      <div class="intro-copy">
-        <h2>Make room for<br><em>better everyday.</em></h2>
-        <p>XELQYRA is being built around a simple idea: the right everyday products can make learning, technology and daily life feel a little better.</p>
-      </div>
-      <div class="intro-mark">X<span>.</span></div>
-    </section>
-
-    <section class="categories section" id="categories">
-      <div class="section-head">
-        <div><div class="section-kicker">02 — EXPLORE BY INTEREST</div><h2>Three worlds.<br><em>One perspective.</em></h2></div>
-        <p>Explore the areas that shape the XELQYRA collection.</p>
-      </div>
-      <div class="category-grid">
-        <a class="category-card education" href="#shop"><span class="cat-index">01 / CATEGORY</span><span class="cat-symbol">✳</span><div><small>LEARN BETTER</small><h3>Education</h3><span class="cat-link">Explore category ↗</span></div></a>
-        <a class="category-card technology" href="#shop"><span class="cat-index">02 / CATEGORY</span><span class="cat-symbol">⌘</span><div><small>WORK SMARTER</small><h3>Technology</h3><span class="cat-link">Explore category ↗</span></div></a>
-        <a class="category-card lifestyle" href="#shop"><span class="cat-index">03 / CATEGORY</span><span class="cat-symbol">◇</span><div><small>LIVE THOUGHTFULLY</small><h3>Lifestyle</h3><span class="cat-link">Explore category ↗</span></div></a>
-      </div>
-    </section>
-
-    <section class="collection section" id="shop">
-      <div class="section-kicker">03 — THE COLLECTION</div>
-      <div class="collection-head"><h2>Worth discovering.</h2><span class="coming-pill"><i></i> COLLECTION IN THE WORKS</span></div>
-      <div id="product-grid" class="product-grid" aria-live="polite"></div>
-      <p class="catalogue-note">Our collection is being carefully prepared. Product listings will appear here once details and availability are confirmed.</p>
-    </section>
-
-    <section class="manifesto">
-      <div class="manifesto-inner"><span class="section-kicker">THE XELQYRA PROMISE</span><h2>Learn with curiosity.<br>Explore with confidence.<br><em>Elevate the everyday.</em></h2><div class="manifesto-rule"></div><p>Learn. Explore. Elevate.</p></div>
-    </section>
-
-    <section class="contact section" id="contact">
-      <div><div class="section-kicker">04 — STAY CONNECTED</div><h2>Something thoughtful<br><em>is on its way.</em></h2></div>
-      <div class="contact-copy"><p>Have a question or want to follow the launch? Get in touch with the XELQYRA team.</p><a class="button button-outline" href="mailto:hello@xelqyra.example" id="email-link">Contact XELQYRA <span>↗</span></a><small>Replace the example email in the website settings before publishing.</small></div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <a class="footer-brand" href="#home">XELQYRA<span>®</span></a>
-    <p>Learn. Explore. Elevate.</p>
-    <div class="footer-bottom"><span>© <span id="year"></span> XELQYRA. All rights reserved.</span><span>EDUCATION · TECHNOLOGY · LIFESTYLE</span><a href="#home">BACK TO TOP ↑</a></div>
-  </footer>
-  <script src="config.js"></script>
-  <script src="products.js"></script>
-  <script src="script.js"></script>
-</body>
-</html>
+<header><div class="wrap nav"><a class="brand" href="#"><img src="assets/xelqyra-logo.png" alt="XELQYRA logo"><span><b>XELQYRA</b><small>LEARN. EXPLORE. ELEVATE.</small></span></a><nav class="navlinks"><a href="#products">Products</a><a href="#how">How to order</a><a href="admin.html">Admin</a></nav></div></header>
+<main>
+<section class="hero"><div class="wrap"><div class="eyebrow">A MORE THOUGHTFUL WAY TO SHOP</div><h1>Learn. Explore.<br><span>Elevate.</span></h1><p>Discover practical picks across education, technology and lifestyle — selected to make everyday life a little easier.</p><a class="btn" href="#products">Explore collection</a></div></section>
+<section class="section wrap" id="products"><h2>Explore products</h2><p class="sub">Products listed here are currently published and available.</p><div class="filters"><button class="filter active" data-category="All">All</button><button class="filter" data-category="Education">Education</button><button class="filter" data-category="Technology">Technology</button><button class="filter" data-category="Lifestyle">Lifestyle</button></div><div id="status">Connecting to the collection…</div><div class="grid" id="productsGrid"></div></section>
+<section class="section wrap" id="how"><h2>How ordering works</h2><p class="sub">Simple WhatsApp ordering. No online payment is collected on this website.</p><div class="steps"><div class="step"><strong>01 — Choose</strong>Browse products and select what you need.</div><div class="step"><strong>02 — Message</strong>Send your order enquiry on WhatsApp.</div><div class="step"><strong>03 — We confirm</strong>An adult business operator confirms stock, final price, payment and dispatch.</div></div></section>
+</main>
+<footer><div class="wrap">© XELQYRA. Learn. Explore. Elevate. <span style="float:right"><a href="mailto:BUSINESS_EMAIL">Contact</a></span></div></footer>
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/11.10.0/firebase-app.js";
+import { getFirestore, collection, getDocs, query, where } from "https://www.gstatic.com/firebasejs/11.10.0/firebase-firestore.js";
+import { firebaseConfig, WHATSAPP_NUMBER } from "./firebase-config.js";
+const grid=document.getElementById("productsGrid"),status=document.getElementById("status");
+let allProducts=[],active="All";
+function money(v){return "₹"+Number(v||0).toLocaleString("en-IN")}
+function render(){const list=active==="All"?allProducts:allProducts.filter(p=>p.category===active);grid.innerHTML="";
+if(!list.length){grid.innerHTML='<div class="empty">No products are available right now. Please check back soon.</div>';return}
+for(const p of list){const card=document.createElement("article");card.className="card";const img=document.createElement("img");img.src=p.imageUrl||"assets/xelqyra-logo.png";img.alt=p.name||"XELQYRA product";img.loading="lazy";const body=document.createElement("div");body.className="cardbody";const h=document.createElement("h3");h.textContent=p.name||"Product";const d=document.createElement("p");d.textContent=p.description||"";const price=document.createElement("div");price.className="price";price.textContent=money(p.price);const btn=document.createElement("button");btn.className="btn";btn.textContent="Enquire on WhatsApp";btn.onclick=()=>{if(!/^\d{10,15}$/.test(WHATSAPP_NUMBER)){alert("WhatsApp ordering is not configured yet.");return}const msg=`Hello XELQYRA, I want to enquire about: ${p.name} | Price shown: ${money(p.price)}. Please confirm availability, final price and delivery.`;window.open("https://wa.me/"+WHATSAPP_NUMBER+"?text="+encodeURIComponent(msg),"_blank")};body.append(h,d,price,btn);card.append(img,body);grid.append(card)}}
+document.querySelectorAll(".filter").forEach(b=>b.addEventListener("click",()=>{document.querySelectorAll(".filter").forEach(x=>x.classList.remove("active"));b.classList.add("active");active=b.dataset.category;render()}));
+try{const app=initializeApp(firebaseConfig),db=getFirestore(app);const q=query(collection(db,"products"),where("status","==","published"),where("available","==",true));const snap=await getDocs(q);allProducts=snap.docs.map(d=>({id:d.id,...d.data()}));status.textContent=allProducts.length?`${allProducts.length} product(s) available`:"Our collection is taking shape. Please check back soon.";render()}catch(e){console.error(e);status.textContent="Products are temporarily unavailable. Please check back later."}
+</script>
+</body></html>
