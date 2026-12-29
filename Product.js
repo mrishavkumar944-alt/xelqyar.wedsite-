@@ -1,16 +1,12 @@
-/* Add only supplier-confirmed products here.
-   Keep this array empty until product, price, stock and delivery details are verified. */
-window.XELQYRA_PRODUCTS = [];
-/*
-const products = [
+ /* XELQYRA Product Catalogue */
+
+window.XELQYRA_PRODUCTS = [
   {
-    name: "Wireless Headphones",
-    price: 999,
+    name: "Premium Foldable Laptop Stand",
     category: "Technology",
-    image: "https://example.com/headphones.jpg",
-    description: "Premium wireless headphones"
-  
+    price: 699,
+    description: "Adjustable and foldable laptop stand designed for comfortable working, better posture and everyday desk use.",
+    image: "https://placehold.co/600x600/101b32/d4af37?text=Laptop+Stand",
+    available: true
+  }
 ];
-  available: true
-}
-*/
